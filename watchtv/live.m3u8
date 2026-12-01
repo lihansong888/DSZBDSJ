@@ -68,7 +68,7 @@ http://59.172.112.202:8000/hls/20/index.m3u8
 #EXTINF:-1 group-title="HS央卫IPTV",浙江卫视
 http://ali-xwl.cztv.com/live/channel011080Plxw.m3u8
 #EXTINF:-1 group-title="HS央卫IPTV",东方卫视
-http://59.172.112.202:8000/hls/21/index.m3u8
+http://hbhyjq.ufyct.com:1088/hls/49/index.m3u8
 #EXTINF:-1 group-title="HS央卫IPTV",深圳卫视
 http://221.226.51.220:50081/newlive/live/hls/32/live.m3u8
 #EXTINF:-1 group-title="HS央卫IPTV",北京卫视
@@ -1491,8 +1491,6 @@ https://live.metshop.top/huya/11342424
 https://live.metshop.top/huya/11352941
 #EXTINF:-1 group-title="HS电影直播频道",古天乐电影
 https://live.metshop.top/huya/29982675
-#EXTINF:-1 group-title="HS电影直播频道",周星驰电影
-https://live.metshop.top/huya/11342412
 #EXTINF:-1 group-title="HS电影直播频道",宇宙科幻合集
 https://live.metshop.top/huya/11342428
 #EXTINF:-1 group-title="HS电影直播频道",强森电影
@@ -1529,8 +1527,6 @@ http://live.metshop.top/huya/11342424?cdn=alicdn
 http://live.metshop.top/huya/11352941?cdn=alicdn
 #EXTINF:-1 group-title="HS电影直播频道",电影动作电影
 http://live.metshop.top/huya/11602077?cdn=alicdn
-#EXTINF:-1 group-title="HS电影直播频道",电影周星星
-http://live.metshop.top/huya/11336587?cdn=alicdn
 #EXTINF:-1 group-title="HS电影直播频道",电影喜剧专场
 http://live.metshop.top/huya/11602044?cdn=alicdn
 #EXTINF:-1 group-title="HS电影直播频道",电影嫣然影厅
