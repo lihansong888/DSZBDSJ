@@ -420,35 +420,25 @@ http://120.76.248.139/live/bfgd/4200000075.m3u8
 #EXTINF:-1 group-title="地方频道",辽宁经济
 http://120.76.248.139/live/bfgd/4200000076.m3u8
 #EXTINF:-1 group-title="地方频道",💚河南卫视
-http://123.14.89.92:3333/hntv-145
-#EXTINF:-1 group-title="地方频道",河南都市
-http://123.14.89.92:3333/hntv-141
+http://117.66.250.157:5003/hntv-145
 #EXTINF:-1 group-title="地方频道",河南民生
-http://123.14.89.92:3333/hntv-146
+http://117.66.250.157:5003/hntv-146
 #EXTINF:-1 group-title="地方频道",河南法治
-http://123.14.89.92:3333/hntv-147
+http://117.66.250.157:5003/hntv-147
 #EXTINF:-1 group-title="地方频道",河南电视剧
-http://123.14.89.92:3333/hntv-148
+http://117.66.250.157:5003/hntv-148
 #EXTINF:-1 group-title="地方频道",河南新闻
-http://123.14.89.92:3333/hntv-149
+http://117.66.250.157:5003/hntv-149
 #EXTINF:-1 group-title="地方频道",河南公共
-http://123.14.89.92:3333/hntv-151
-#EXTINF:-1 group-title="地方频道",河南乡村
-http://123.14.89.92:3333/hntv-152
+http://117.66.250.157:5003/hntv-151
 #EXTINF:-1 group-title="地方频道",河南梨园
-http://123.14.89.92:3333/hntv-154
+http://117.66.250.157:5003/hntv-154
 #EXTINF:-1 group-title="地方频道",武术世界
-http://123.14.89.92:3333/hntv-156
+http://117.66.250.157:5003/hntv-156
 #EXTINF:-1 group-title="地方频道",文物宝库
-http://123.14.89.92:3333/hntv-155
+http://117.66.250.157:5003/hntv-155
 #EXTINF:-1 group-title="地方频道",国学频道
-http://123.14.89.92:3333/hntv-194
-#EXTINF:-1 group-title="地方频道",河南都市
-http://42.225.117.174:11199/tsfile/live/0139_1.m3u8?key=txiptv&playlive=1&authid=0
-#EXTINF:-1 group-title="地方频道",河南民生
-http://42.225.117.174:11199/tsfile/live/1000_1.m3u8?key=txiptv&playlive=1&authid=0
-#EXTINF:-1 group-title="地方频道",河南梨园
-http://42.225.117.174:11199/tsfile/live/1001_1.m3u8?key=txiptv&playlive=1&authid=0
+http://117.66.250.157:5003/hntv-194
 #EXTINF:-1 group-title="地方频道",💚河北卫视
 http://tv.pull.hebtv.com/jishi/weishipindao.m3u8?t=1893427200&k=590149d139a9820d4a4e5c89383199b1
 #EXTINF:-1 group-title="地方频道",河北经济生活
@@ -1491,6 +1481,8 @@ https://live.metshop.top/huya/11342424
 https://live.metshop.top/huya/11352941
 #EXTINF:-1 group-title="HS电影直播频道",古天乐电影
 https://live.metshop.top/huya/29982675
+#EXTINF:-1 group-title="HS电影直播频道",周星驰电影
+https://live.metshop.top/huya/11342412
 #EXTINF:-1 group-title="HS电影直播频道",宇宙科幻合集
 https://live.metshop.top/huya/11342428
 #EXTINF:-1 group-title="HS电影直播频道",强森电影
@@ -1527,6 +1519,8 @@ http://live.metshop.top/huya/11342424?cdn=alicdn
 http://live.metshop.top/huya/11352941?cdn=alicdn
 #EXTINF:-1 group-title="HS电影直播频道",电影动作电影
 http://live.metshop.top/huya/11602077?cdn=alicdn
+#EXTINF:-1 group-title="HS电影直播频道",电影周星星
+http://live.metshop.top/huya/11336587?cdn=alicdn
 #EXTINF:-1 group-title="HS电影直播频道",电影喜剧专场
 http://live.metshop.top/huya/11602044?cdn=alicdn
 #EXTINF:-1 group-title="HS电影直播频道",电影嫣然影厅
