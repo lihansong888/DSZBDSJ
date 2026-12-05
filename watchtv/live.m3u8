@@ -2,7 +2,7 @@
 #EXTINF:-1 group-title="HS央卫IPTV",CCTV1
 http://121.57.88.206:898/hls/1/index.m3u8
 #EXTINF:-1 group-title="HS央卫IPTV",CCTV2
-https://iptv.catvod.com/douyin/nuanxinnengl
+http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_CCTV-2-HQ/G_CCTV-2-HQ.m3u8
 #EXTINF:-1 group-title="HS央卫IPTV",CCTV3
 http://59.172.112.202:8000/hls/3/index.m3u8
 #EXTINF:-1 group-title="HS央卫IPTV",CCTV4
@@ -1479,6 +1479,8 @@ https://live.metshop.top/huya/11342424
 https://live.metshop.top/huya/11352941
 #EXTINF:-1 group-title="HS电影直播频道",古天乐电影
 https://live.metshop.top/huya/29982675
+#EXTINF:-1 group-title="HS电影直播频道",周星驰电影
+https://live.metshop.top/huya/11342412
 #EXTINF:-1 group-title="HS电影直播频道",宇宙科幻合集
 https://live.metshop.top/huya/11342428
 #EXTINF:-1 group-title="HS电影直播频道",强森电影
@@ -1515,6 +1517,8 @@ http://live.metshop.top/huya/11342424?cdn=alicdn
 http://live.metshop.top/huya/11352941?cdn=alicdn
 #EXTINF:-1 group-title="HS电影直播频道",电影动作电影
 http://live.metshop.top/huya/11602077?cdn=alicdn
+#EXTINF:-1 group-title="HS电影直播频道",电影周星星
+http://live.metshop.top/huya/11336587?cdn=alicdn
 #EXTINF:-1 group-title="HS电影直播频道",电影喜剧专场
 http://live.metshop.top/huya/11602044?cdn=alicdn
 #EXTINF:-1 group-title="HS电影直播频道",电影嫣然影厅
@@ -1535,6 +1539,8 @@ http://live.metshop.top/huya/21059587?cdn=alicdn
 http://live.metshop.top/huya/11601971?cdn=alicdn
 #EXTINF:-1 group-title="HS电影直播频道",电影高分动作
 http://live.metshop.top/huya/11352884?cdn=alicdn
+#EXTINF:-1 group-title="HS电影直播频道",罪犯电影
+https://live.metshop.top/huya/11352962
 #EXTINF:-1 group-title="HS电影直播频道",谍战电影
 https://live.metshop.top/huya/21059585
 #EXTINF:-1 group-title="HS电影直播频道",贺岁电影
