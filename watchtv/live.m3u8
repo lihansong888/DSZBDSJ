@@ -420,25 +420,25 @@ http://120.76.248.139/live/bfgd/4200000075.m3u8
 #EXTINF:-1 group-title="地方频道",辽宁经济
 http://120.76.248.139/live/bfgd/4200000076.m3u8
 #EXTINF:-1 group-title="地方频道",💚河南卫视
-http://117.66.250.157:5003/hntv-145
+http://124.77.81.21:1905/hntv-145
 #EXTINF:-1 group-title="地方频道",河南民生
-http://117.66.250.157:5003/hntv-146
+http://124.77.81.21:1905/hntv-146
 #EXTINF:-1 group-title="地方频道",河南法治
-http://117.66.250.157:5003/hntv-147
+http://124.77.81.21:1905/hntv-147
 #EXTINF:-1 group-title="地方频道",河南电视剧
-http://117.66.250.157:5003/hntv-148
+http://124.77.81.21:1905/hntv-148
 #EXTINF:-1 group-title="地方频道",河南新闻
-http://117.66.250.157:5003/hntv-149
+http://124.77.81.21:1905/hntv-149
 #EXTINF:-1 group-title="地方频道",河南公共
-http://117.66.250.157:5003/hntv-151
+http://124.77.81.21:1905/hntv-151
 #EXTINF:-1 group-title="地方频道",河南梨园
-http://117.66.250.157:5003/hntv-154
+http://124.77.81.21:1905/hntv-154
 #EXTINF:-1 group-title="地方频道",武术世界
-http://117.66.250.157:5003/hntv-156
+http://124.77.81.21:1905/hntv-156
 #EXTINF:-1 group-title="地方频道",文物宝库
-http://117.66.250.157:5003/hntv-155
+http://124.77.81.21:1905/hntv-155
 #EXTINF:-1 group-title="地方频道",国学频道
-http://117.66.250.157:5003/hntv-194
+http://124.77.81.21:1905/hntv-194
 #EXTINF:-1 group-title="地方频道",💚河北卫视
 http://tv.pull.hebtv.com/jishi/weishipindao.m3u8?t=1893427200&k=590149d139a9820d4a4e5c89383199b1
 #EXTINF:-1 group-title="地方频道",河北经济生活
@@ -1521,8 +1521,6 @@ http://live.metshop.top/huya/11602077?cdn=alicdn
 http://live.metshop.top/huya/11336587?cdn=alicdn
 #EXTINF:-1 group-title="HS电影直播频道",电影喜剧专场
 http://live.metshop.top/huya/11602044?cdn=alicdn
-#EXTINF:-1 group-title="HS电影直播频道",电影嫣然影厅
-http://live.metshop.top/huya/11601977?cdn=alicdn
 #EXTINF:-1 group-title="HS电影直播频道",电影战争片
 http://live.metshop.top/huya/21059574?cdn=alicdn
 #EXTINF:-1 group-title="HS电影直播频道",电影搞笑喜剧
