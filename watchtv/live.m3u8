@@ -8,9 +8,9 @@ http://59.172.112.202:8000/hls/3/index.m3u8
 #EXTINF:-1 group-title="HS央卫IPTV",CCTV4
 http://121.57.88.206:898/hls/4/index.m3u8
 #EXTINF:-1 group-title="HS央卫IPTV",CCTV4欧洲
-http://175.24.134.198:1234/608807419
+http://218.81.0.25:3000/608807419
 #EXTINF:-1 group-title="HS央卫IPTV",CCTV4美洲
-http://175.24.134.198:1234/608807416
+http://218.81.0.25:3000/608807416
 #EXTINF:-1 group-title="HS央卫IPTV",CCTV5
 http://59.172.112.202:8000/hls/5/index.m3u8
 #EXTINF:-1 group-title="HS央卫IPTV",CCTV5+
@@ -44,11 +44,11 @@ http://121.57.88.206:898/hls/17/index.m3u8
 #EXTINF:-1 group-title="HS央卫IPTV",CGTN
 https://0472.org/hls/cgtn.m3u8
 #EXTINF:-1 group-title="HS央卫IPTV",CGTN法语
-http://175.24.134.198:1234/609006476
+http://218.81.0.25:3000/609006476
 #EXTINF:-1 group-title="HS央卫IPTV",CGTN俄语
-http://175.24.134.198:1234/609006446
+http://218.81.0.25:3000/609006446
 #EXTINF:-1 group-title="HS央卫IPTV",CGTN阿拉伯语
-http://175.24.134.198:1234/609154345
+http://218.81.0.25:3000/609154345
 #EXTINF:-1 group-title="HS央卫IPTV",CGTN西班牙语
 http://espanol-liveali.cgtn.com/hls/LSveOGBaBw41Ea7ukkVAUdKQ220802LSTexu6xAuFH8VZNBLE1ZNEa220802cd.m3u8
 #EXTINF:-1 group-title="HS央卫IPTV",CGTN外语纪录
@@ -90,31 +90,33 @@ http://hbhyjq.ufyct.com:1088/hls/44/index.m3u8
 #EXTINF:-1 group-title="HS央卫IPTV",河南卫视
 http://xn--z6ut02b.xn--qoqw77q.top/iptv.php?id=hnws
 #EXTINF:-1 group-title="HS央卫IPTV",江西卫视
-http://175.24.134.198:1234/783847495
+http://218.81.0.25:3000/783847495
 #EXTINF:-1 group-title="HS央卫IPTV",辽宁卫视
-http://175.24.134.198:1234/630291707
+http://218.81.0.25:3000/630291707
 #EXTINF:-1 group-title="HS央卫IPTV",安徽卫视
 http://221.226.51.220:50081/newlive/live/hls/36/live.m3u8
 #EXTINF:-1 group-title="HS央卫IPTV",河北卫视
-http://175.24.134.198:1234/962042070
+http://218.81.0.25:3000/962042070
 #EXTINF:-1 group-title="HS央卫IPTV",山东卫视
 http://221.226.51.220:50081/newlive/live/hls/34/live.m3u8
 #EXTINF:-1 group-title="HS央卫IPTV",天津卫视
 http://221.226.51.220:50081/newlive/live/hls/26/live.m3u8
 #EXTINF:-1 group-title="HS央卫IPTV",吉林卫视
-http://175.24.134.198:1234/947472500
+http://218.81.0.25:3000/947472500
 #EXTINF:-1 group-title="HS央卫IPTV",陕西卫视
 http://112.27.5.218:9901/tsfile/live/faacts/0136_1.m3u8?key=txiptv&playlive=1&authid=0
 #EXTINF:-1 group-title="HS央卫IPTV",宁夏卫视
-http://175.24.134.198:1234/738910535
+http://218.81.0.25:3000/738910535
 #EXTINF:-1 group-title="HS央卫IPTV",内蒙古卫视
 http://121.57.88.206:898/hls/19/index.m3u8
 #EXTINF:-1 group-title="HS央卫IPTV",云南卫视
 http://221.226.51.220:50081/newlive/live/hls/33/live.m3u8
+#EXTINF:-1 group-title="HS央卫IPTV",贵州卫视
+http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_GUIZHOU-HQ/G_GUIZHOU-HQ.m3u8
 #EXTINF:-1 group-title="HS央卫IPTV",山西卫视
 http://hbhyjq.ufyct.com:1088/hls/56/index.m3u8
 #EXTINF:-1 group-title="HS央卫IPTV",青海卫视
-http://175.24.134.198:1234/947472506
+http://218.81.0.25:3000/947472506
 #EXTINF:-1 group-title="HS央卫IPTV",甘肃卫视
 http://119.62.24.75:50085/tsfile/live/0131_1.m3u8?key=txiptv&playlive=0&authid=0
 #EXTINF:-1 group-title="HS央卫IPTV",西藏卫视
@@ -122,9 +124,9 @@ http://58.56.162.102:4466/newlive/live/hls/45/live.m3u8
 #EXTINF:-1 group-title="HS央卫IPTV",新疆卫视
 http://119.62.24.75:50085/tsfile/live/1001_1.m3u8?key=txiptv&playlive=0&authid=0
 #EXTINF:-1 group-title="HS央卫IPTV",兵团卫视
-http://175.24.134.198:1234/956923145
+http://218.81.0.25:3000/956923145
 #EXTINF:-1 group-title="HS央卫IPTV",大湾区卫视
-http://175.24.134.198:1234/608917627
+http://218.81.0.25:3000/608917627
 #EXTINF:-1 group-title="HS央卫IPTV",延边卫视
 https://srs.iyb983.cn/video/CYS/index.m3u8
 #EXTINF:-1 group-title="HS央卫IPTV",三沙卫视
@@ -138,13 +140,13 @@ http://183.250.156.180:9999/newlive/live/hls/27/live.m3u8
 #EXTINF:-1 group-title="HS央卫IPTV",CETV1
 http://120.237.39.10:9901/tsfile/live/1039_1.m3u8?key=txiptv&playlive=1&down=1
 #EXTINF:-1 group-title="HS央卫IPTV",CETV1
-http://175.24.134.198:1234/923287154
+http://218.81.0.25:3000/923287154
 #EXTINF:-1 group-title="HS央卫IPTV",CETV2
-http://175.24.134.198:1234/923287211
+http://218.81.0.25:3000/923287211
 #EXTINF:-1 group-title="HS央卫IPTV",CETV3
 http://183.222.15.202:4321/rtp/239.11.0.247:5140
 #EXTINF:-1 group-title="HS央卫IPTV",CETV4
-http://175.24.134.198:1234/923287339
+http://218.81.0.25:3000/923287339
 #EXTINF:-1 group-title="HS央卫IPTV",CEC文化
 http://play.cec-tv.com.cn/channel/cec-tv1.m3u8
 #EXTINF:-1 group-title="HS央卫IPTV",CEC旅游
@@ -1139,340 +1141,222 @@ http://lvbaiducdnct.inter.ptqy.gitv.tv/tslive/c58_fast_949_1080P_t10/c58_fast_94
 http://lvbaiducdnct.inter.ptqy.gitv.tv/tslive/c58_fast_975_1080P_t10/c58_fast_975_1080P_t10.m3u8?d
 #EXTINF:-1 group-title="HS爱奇艺频道",爱情生活
 http://lvbaiducdnct.inter.ptqy.gitv.tv/tslive/c59_fast_967_1080P_t10/c59_fast_967_1080P_t10.m3u8?d
-#EXTINF:-1 group-title="风云极速频道",东森电影
-http://iptv.4666888.xyz/iptv2A.php?id=48
-#EXTINF:-1 group-title="风云极速频道",TVBS新闻
-http://iptv.4666888.xyz/iptv2A.php?id=43
-#EXTINF:-1 group-title="风云极速频道",民视
-http://iptv.4666888.xyz/iptv2A.php?id=55
-#EXTINF:-1 group-title="风云极速频道",华艺中文
-http://iptv.4666888.xyz/iptv2A.php?id=37
-#EXTINF:-1 group-title="风云极速频道",爱奇艺
-http://iptv.4666888.xyz/iptv2A.php?id=21
-#EXTINF:-1 group-title="风云极速频道",靖洋戏剧
-http://iptv.4666888.xyz/iptv2A.php?id=42
-#EXTINF:-1 group-title="风云极速频道",靖天电影
-http://iptv.4666888.xyz/iptv2A.php?id=56
-#EXTINF:-1 group-title="风云极速频道",FGM_gold电影
-http://iptv.4666888.xyz/iptv2A.php?id=54
-#EXTINF:-1 group-title="风云极速频道",龙华电影
-http://iptv.4666888.xyz/iptv2A.php?id=45
-#EXTINF:-1 group-title="风云极速频道",龙华洋片
-http://iptv.4666888.xyz/iptv2A.php?id=60
-#EXTINF:-1 group-title="风云极速频道",风云恐怖电影
-http://iptv.4666888.xyz/iptv2A.php?id=59
-#EXTINF:-1 group-title="风云极速频道",ROCK_Action
-http://iptv.4666888.xyz/iptv2A.php?id=50
-#EXTINF:-1 group-title="风云极速频道",梦工场动漫
-http://iptv.4666888.xyz/iptv2A.php?id=40
-#EXTINF:-1 group-title="风云极速频道",Duck TV儿童卡通
-http://iptv.4666888.xyz/iptv2A.php?id=39
-#EXTINF:-1 group-title="风云极速频道",MOMO亲子
-http://iptv.4666888.xyz/iptv2A.php?id=49
-#EXTINF:-1 group-title="风云极速频道",金光布袋戏
-http://iptv.4666888.xyz/iptv2A.php?id=38
-#EXTINF:-1 group-title="风云极速频道",民视综艺
-http://iptv.4666888.xyz/iptv2A.php?id=46
-#EXTINF:-1 group-title="风云极速频道",民视影剧
-http://iptv.4666888.xyz/iptv2A.php?id=53
-#EXTINF:-1 group-title="风云极速频道",TVBS精采
-http://iptv.4666888.xyz/iptv2A.php?id=47
-#EXTINF:-1 group-title="风云极速频道",台视综合
-http://iptv.4666888.xyz/iptv2A.php?id=51
-#EXTINF:-1 group-title="风云极速频道",TVBS台剧
-http://iptv.4666888.xyz/iptv2A.php?id=58
-#EXTINF:-1 group-title="风云极速频道",八度空间
-http://iptv.4666888.xyz/iptv2A.php?id=52
-#EXTINF:-1 group-title="风云极速频道",韩流美食料理秀
-http://iptv.4666888.xyz/iptv2A.php?id=63
-#EXTINF:-1 group-title="风云极速频道",娱乐百分百
-http://iptv.4666888.xyz/iptv2A.php?id=64
-#EXTINF:-1 group-title="风云极速频道",综艺大赢家
-http://iptv.4666888.xyz/iptv2A.php?id=65
-#EXTINF:-1 group-title="风云极速频道",凤凰中文
-http://iptv.4666888.xyz/iptv2A.php?id=19
-#EXTINF:-1 group-title="风云极速频道",TVB黄金华剧
-http://iptv.4666888.xyz/iptv2A.php?id=34
-#EXTINF:-1 group-title="风云极速频道",TVB翡翠(马来)
-http://iptv.4666888.xyz/iptv2A.php?id=28
-#EXTINF:-1 group-title="风云极速频道",TVB明珠
-http://iptv.4666888.xyz/iptv2A.php?id=29
-#EXTINF:-1 group-title="风云极速频道",TVBJ1
-http://iptv.4666888.xyz/iptv2A.php?id=26
-#EXTINF:-1 group-title="风云极速频道",TVB1
-http://iptv.4666888.xyz/iptv2A.php?id=25
-#EXTINF:-1 group-title="风云极速频道",千禧经典
-http://iptv.4666888.xyz/iptv2A.php?id=22
-#EXTINF:-1 group-title="风云极速频道",HOY77
-http://iptv.4666888.xyz/iptv2A.php?id=35
-#EXTINF:-1 group-title="风云极速频道",TVB-奖门人
-http://iptv.4666888.xyz/iptv2A.php?id=31
-#EXTINF:-1 group-title="风云极速频道",TVB-金曲
-http://iptv.4666888.xyz/iptv2A.php?id=17
-#EXTINF:-1 group-title="风云极速频道",RTHK31
-http://iptv.4666888.xyz/iptv2A.php?id=23
-#EXTINF:-1 group-title="风云极速频道",TVB娱乐新闻
-http://iptv.4666888.xyz/iptv2A.php?id=36
-#EXTINF:-1 group-title="风云极速频道",MYTV黄金翡翠
-http://iptv.4666888.xyz/iptv2A.php?id=32
-#EXTINF:-1 group-title="风云极速频道",TVB翡翠剧集
-http://iptv.4666888.xyz/iptv2A.php?id=33
-#EXTINF:-1 group-title="风云极速频道",澳视澳门
-http://iptv.4666888.xyz/iptv2A.php?id=41
-#EXTINF:-1 group-title="风云极速频道",中国电影
-http://iptv.4666888.xyz/iptv2A.php?id=61
-#EXTINF:-1 group-title="风云极速频道",创世电视
-http://iptv.4666888.xyz/iptv2A.php?id=20
-#EXTINF:-1 group-title="风云极速频道",CCTV1综合
-http://iptv.4666888.xyz/iptv2A.php?id=7
-#EXTINF:-1 group-title="风云极速频道",CCTV2财经
-http://iptv.4666888.xyz/iptv2A.php?id=8
-#EXTINF:-1 group-title="风云极速频道",CCTV3综艺
-http://iptv.4666888.xyz/iptv2A.php?id=9
-#EXTINF:-1 group-title="风云极速频道",CCTV14少儿
-http://iptv.4666888.xyz/iptv2A.php?id=12
-#EXTINF:-1 group-title="风云极速频道",广东卫视
-http://iptv.4666888.xyz/iptv2A.php?id=18
-#EXTINF:-1 group-title="风云极速频道",湖南卫视
-http://iptv.4666888.xyz/iptv2A.php?id=13
-#EXTINF:-1 group-title="风云极速频道",浙江卫视
-http://iptv.4666888.xyz/iptv2A.php?id=14
-#EXTINF:-1 group-title="风云极速频道",湖北卫视
-http://iptv.4666888.xyz/iptv2A.php?id=15
-#EXTINF:-1 group-title="风云极速频道",贵州卫视
-http://iptv.4666888.xyz/iptv2A.php?id=16
-#EXTINF:-1 group-title="风云极速频道",FightSports
-http://iptv.4666888.xyz/iptv2A.php?id=1
-#EXTINF:-1 group-title="风云极速频道",TntSports1
-http://iptv.4666888.xyz/iptv2A.php?id=2
-#EXTINF:-1 group-title="风云极速频道",beINSports1
-http://iptv.4666888.xyz/iptv2A.php?id=3
-#EXTINF:-1 group-title="风云极速频道",NowSports1
-http://iptv.4666888.xyz/iptv2A.php?id=11
-#EXTINF:-1 group-title="风云极速频道",SkysportsF1
-http://iptv.4666888.xyz/iptv2A.php?id=4
-#EXTINF:-1 group-title="风云极速频道",SkySportsFootball
-http://iptv.4666888.xyz/iptv2A.php?id=5
-#EXTINF:-1 group-title="风云极速频道",SkyTennis+
-http://iptv.4666888.xyz/iptv2A.php?id=6
-#EXTINF:-1 group-title="风云极速频道",博斯高球1
-http://iptv.4666888.xyz/iptv2A.php?id=10
 #EXTINF:-1 group-title="咪咕视频",CCTV1综合
-http://175.24.134.198:1234/608807420
+http://218.81.0.25:3000/608807420
 #EXTINF:-1 group-title="咪咕视频",CCTV2财经
-http://175.24.134.198:1234/631780532
+http://218.81.0.25:3000/631780532
 #EXTINF:-1 group-title="咪咕视频",CCTV3综艺
-http://175.24.134.198:1234/624878271
+http://218.81.0.25:3000/624878271
 #EXTINF:-1 group-title="咪咕视频",CCTV4中文国际
-http://175.24.134.198:1234/631780421
+http://218.81.0.25:3000/631780421
 #EXTINF:-1 group-title="咪咕视频",CCTV5体育
-http://175.24.134.198:1234/641886683
+http://218.81.0.25:3000/641886683
 #EXTINF:-1 group-title="咪咕视频",CCTV5+体育赛事
-http://175.24.134.198:1234/641886773
+http://218.81.0.25:3000/641886773
 #EXTINF:-1 group-title="咪咕视频",CCTV6电影
-http://175.24.134.198:1234/624878396
+http://218.81.0.25:3000/624878396
 #EXTINF:-1 group-title="咪咕视频",CCTV7国防军事
-http://175.24.134.198:1234/673168121
+http://218.81.0.25:3000/673168121
 #EXTINF:-1 group-title="咪咕视频",CCTV8电视剧
-http://175.24.134.198:1234/624878356
+http://218.81.0.25:3000/624878356
 #EXTINF:-1 group-title="咪咕视频",CCTV9纪录
-http://175.24.134.198:1234/673168140
+http://218.81.0.25:3000/673168140
 #EXTINF:-1 group-title="咪咕视频",CCTV10科教
-http://175.24.134.198:1234/624878405
+http://218.81.0.25:3000/624878405
 #EXTINF:-1 group-title="咪咕视频",CCTV11戏曲
-http://175.24.134.198:1234/667987558
+http://218.81.0.25:3000/667987558
 #EXTINF:-1 group-title="咪咕视频",CCTV12社会与法
-http://175.24.134.198:1234/673168185
+http://218.81.0.25:3000/673168185
 #EXTINF:-1 group-title="咪咕视频",CCTV13新闻
-http://175.24.134.198:1234/608807423
+http://218.81.0.25:3000/608807423
 #EXTINF:-1 group-title="咪咕视频",CCTV14少儿
-http://175.24.134.198:1234/624878440
+http://218.81.0.25:3000/624878440
 #EXTINF:-1 group-title="咪咕视频",CCTV15音乐
-http://175.24.134.198:1234/673168223
+http://218.81.0.25:3000/673168223
 #EXTINF:-1 group-title="咪咕视频",CCTV17农业农村
-http://175.24.134.198:1234/673168256
+http://218.81.0.25:3000/673168256
 #EXTINF:-1 group-title="咪咕视频",CGTN外语纪录
-http://175.24.134.198:1234/609006487
+http://218.81.0.25:3000/609006487
 #EXTINF:-1 group-title="咪咕视频",CGTN西班牙语
-http://175.24.134.198:1234/609006450
+http://218.81.0.25:3000/609006450
 #EXTINF:-1 group-title="咪咕视频",老故事
-http://175.24.134.198:1234/884121956
+http://218.81.0.25:3000/884121956
 #EXTINF:-1 group-title="咪咕视频",发现之旅
-http://175.24.134.198:1234/624878970
+http://218.81.0.25:3000/624878970
 #EXTINF:-1 group-title="咪咕视频",中学生
-http://175.24.134.198:1234/708869532
+http://218.81.0.25:3000/708869532
 #EXTINF:-1 group-title="咪咕视频",CGTN
-http://175.24.134.198:1234/609017205
+http://218.81.0.25:3000/609017205
 #EXTINF:-1 group-title="咪咕视频",赛事最经典
-http://175.24.134.198:1234/646596895
+http://218.81.0.25:3000/646596895
 #EXTINF:-1 group-title="咪咕视频",体坛名栏汇
-http://175.24.134.198:1234/629943305
+http://218.81.0.25:3000/629943305
 #EXTINF:-1 group-title="咪咕视频",四海钓鱼
-http://175.24.134.198:1234/637444975
+http://218.81.0.25:3000/637444975
 #EXTINF:-1 group-title="咪咕视频",陕西体育休闲频道
-http://175.24.134.198:1234/956909356
+http://218.81.0.25:3000/956909356
 #EXTINF:-1 group-title="咪咕视频",24小时城市联赛轮播台
-http://175.24.134.198:1234/915512915
+http://218.81.0.25:3000/915512915
 #EXTINF:-1 group-title="咪咕视频",武术世界
-http://175.24.134.198:1234/958475359
+http://218.81.0.25:3000/958475359
 #EXTINF:-1 group-title="咪咕视频",快乐垂钓
-http://175.24.134.198:1234/961930263
+http://218.81.0.25:3000/961930263
 #EXTINF:-1 group-title="咪咕视频",东方卫视
-http://175.24.134.198:1234/651632648
+http://218.81.0.25:3000/651632648
 #EXTINF:-1 group-title="咪咕视频",江苏卫视
-http://175.24.134.198:1234/623899368
+http://218.81.0.25:3000/623899368
 #EXTINF:-1 group-title="咪咕视频",广东卫视
-http://175.24.134.198:1234/608831231
+http://218.81.0.25:3000/608831231
 #EXTINF:-1 group-title="咪咕视频",北京卫视
-http://175.24.134.198:1234/630287636
+http://218.81.0.25:3000/630287636
 #EXTINF:-1 group-title="咪咕视频",河南卫视
-http://175.24.134.198:1234/790187291
+http://218.81.0.25:3000/790187291
 #EXTINF:-1 group-title="咪咕视频",陕西卫视
-http://175.24.134.198:1234/738910838
+http://218.81.0.25:3000/738910838
 #EXTINF:-1 group-title="咪咕视频",湖北卫视
-http://175.24.134.198:1234/947472496
+http://218.81.0.25:3000/947472496
 #EXTINF:-1 group-title="咪咕视频",东南卫视
-http://175.24.134.198:1234/849116810
+http://218.81.0.25:3000/849116810
 #EXTINF:-1 group-title="咪咕视频",海南卫视
-http://175.24.134.198:1234/947472502
+http://218.81.0.25:3000/947472502
 #EXTINF:-1 group-title="咪咕视频",海峡卫视
-http://175.24.134.198:1234/849119120
+http://218.81.0.25:3000/849119120
 #EXTINF:-1 group-title="咪咕视频",中国农林卫视
-http://175.24.134.198:1234/956904896
+http://218.81.0.25:3000/956904896
 #EXTINF:-1 group-title="咪咕视频",重庆卫视
-http://175.24.134.198:1234/738910914
+http://218.81.0.25:3000/738910914
 #EXTINF:-1 group-title="咪咕视频",三沙卫视
-http://175.24.134.198:1234/961023778
+http://218.81.0.25:3000/961023778
 #EXTINF:-1 group-title="咪咕视频",上海新闻综合
-http://175.24.134.198:1234/651632657
+http://218.81.0.25:3000/651632657
 #EXTINF:-1 group-title="咪咕视频",上视东方影视
-http://175.24.134.198:1234/617290047
+http://218.81.0.25:3000/617290047
 #EXTINF:-1 group-title="咪咕视频",上海第一财经
-http://175.24.134.198:1234/608780988
+http://218.81.0.25:3000/608780988
 #EXTINF:-1 group-title="咪咕视频",南京新闻综合频道
-http://175.24.134.198:1234/838109047
+http://218.81.0.25:3000/838109047
 #EXTINF:-1 group-title="咪咕视频",南京教科频道
-http://175.24.134.198:1234/838153729
+http://218.81.0.25:3000/838153729
 #EXTINF:-1 group-title="咪咕视频",南京十八频道
-http://175.24.134.198:1234/838151753
+http://218.81.0.25:3000/838151753
 #EXTINF:-1 group-title="咪咕视频",体育休闲频道
-http://175.24.134.198:1234/626064707
+http://218.81.0.25:3000/626064707
 #EXTINF:-1 group-title="咪咕视频",江苏城市频道
-http://175.24.134.198:1234/626064714
+http://218.81.0.25:3000/626064714
 #EXTINF:-1 group-title="咪咕视频",江苏国际
-http://175.24.134.198:1234/626064674
+http://218.81.0.25:3000/626064674
 #EXTINF:-1 group-title="咪咕视频",江苏教育
-http://175.24.134.198:1234/628008321
+http://218.81.0.25:3000/628008321
 #EXTINF:-1 group-title="咪咕视频",江苏影视频道
-http://175.24.134.198:1234/626064697
+http://218.81.0.25:3000/626064697
 #EXTINF:-1 group-title="咪咕视频",江苏综艺频道
-http://175.24.134.198:1234/626065193
+http://218.81.0.25:3000/626065193
 #EXTINF:-1 group-title="咪咕视频",公共新闻频道
-http://175.24.134.198:1234/626064693
+http://218.81.0.25:3000/626064693
 #EXTINF:-1 group-title="咪咕视频",盐城新闻综合
-http://175.24.134.198:1234/639731825
+http://218.81.0.25:3000/639731825
 #EXTINF:-1 group-title="咪咕视频",淮安新闻综合
-http://175.24.134.198:1234/639731826
+http://218.81.0.25:3000/639731826
 #EXTINF:-1 group-title="咪咕视频",泰州新闻综合
-http://175.24.134.198:1234/639731818
+http://218.81.0.25:3000/639731818
 #EXTINF:-1 group-title="咪咕视频",连云港新闻综合
-http://175.24.134.198:1234/639731715
+http://218.81.0.25:3000/639731715
 #EXTINF:-1 group-title="咪咕视频",宿迁新闻综合
-http://175.24.134.198:1234/639731832
+http://218.81.0.25:3000/639731832
 #EXTINF:-1 group-title="咪咕视频",徐州新闻综合
-http://175.24.134.198:1234/639731747
+http://218.81.0.25:3000/639731747
 #EXTINF:-1 group-title="咪咕视频",优漫卡通频道
-http://175.24.134.198:1234/626064703
+http://218.81.0.25:3000/626064703
 #EXTINF:-1 group-title="咪咕视频",江阴新闻综合
-http://175.24.134.198:1234/955227979
+http://218.81.0.25:3000/955227979
 #EXTINF:-1 group-title="咪咕视频",南通新闻综合
-http://175.24.134.198:1234/955227985
+http://218.81.0.25:3000/955227985
 #EXTINF:-1 group-title="咪咕视频",宜兴新闻综合
-http://175.24.134.198:1234/955227996
+http://218.81.0.25:3000/955227996
 #EXTINF:-1 group-title="咪咕视频",溧水新闻综合
-http://175.24.134.198:1234/639737327
+http://218.81.0.25:3000/639737327
 #EXTINF:-1 group-title="咪咕视频",陕西银龄频道
-http://175.24.134.198:1234/956909362
+http://218.81.0.25:3000/956909362
 #EXTINF:-1 group-title="咪咕视频",陕西都市青春频道
-http://175.24.134.198:1234/956909358
+http://218.81.0.25:3000/956909358
 #EXTINF:-1 group-title="咪咕视频",陕西秦腔频道
-http://175.24.134.198:1234/956909303
+http://218.81.0.25:3000/956909303
 #EXTINF:-1 group-title="咪咕视频",陕西新闻资讯频道
-http://175.24.134.198:1234/956909289
+http://218.81.0.25:3000/956909289
 #EXTINF:-1 group-title="咪咕视频",财富天下
-http://175.24.134.198:1234/956923159
+http://218.81.0.25:3000/956923159
 #EXTINF:-1 group-title="咪咕视频",镇江新闻综合
-http://175.24.134.198:1234/639731783
+http://218.81.0.25:3000/639731783
 #EXTINF:-1 group-title="咪咕视频",海南广播电视总台新闻频道
-http://175.24.134.198:1234/962067517
+http://218.81.0.25:3000/962067517
 #EXTINF:-1 group-title="咪咕视频",海南广播电视总台自贸频道
-http://175.24.134.198:1234/962045226
+http://218.81.0.25:3000/962045226
 #EXTINF:-1 group-title="咪咕视频",海南广播电视总台社会与法频道
-http://175.24.134.198:1234/962045223
+http://218.81.0.25:3000/962045223
 #EXTINF:-1 group-title="咪咕视频",海南广播电视总台文旅频道
-http://175.24.134.198:1234/962067526
+http://218.81.0.25:3000/962067526
 #EXTINF:-1 group-title="咪咕视频",海南广播电视总台少儿频道
-http://175.24.134.198:1234/962067523
+http://218.81.0.25:3000/962067523
 #EXTINF:-1 group-title="咪咕视频",经典香港电影
-http://175.24.134.198:1234/625703337
+http://218.81.0.25:3000/625703337
 #EXTINF:-1 group-title="咪咕视频",抗战经典影片
-http://175.24.134.198:1234/617432318
+http://218.81.0.25:3000/617432318
 #EXTINF:-1 group-title="咪咕视频",新片放映厅
-http://175.24.134.198:1234/619495952
+http://218.81.0.25:3000/619495952
 #EXTINF:-1 group-title="咪咕视频",CHC影迷电影
-http://175.24.134.198:1234/952383261
+http://218.81.0.25:3000/952383261
 #EXTINF:-1 group-title="咪咕视频",CHC动作电影
-http://175.24.134.198:1234/644368714
+http://218.81.0.25:3000/644368714
 #EXTINF:-1 group-title="咪咕视频",CHC家庭影院
-http://175.24.134.198:1234/644368373
+http://218.81.0.25:3000/644368373
 #EXTINF:-1 group-title="咪咕视频",和美乡途轮播台
-http://175.24.134.198:1234/713591450
+http://218.81.0.25:3000/713591450
 #EXTINF:-1 group-title="咪咕视频",南方影视
-http://175.24.134.198:1234/614961829
+http://218.81.0.25:3000/614961829
 #EXTINF:-1 group-title="咪咕视频",中国航天“逆袭”之路
-http://175.24.134.198:1234/713600957
+http://218.81.0.25:3000/713600957
 #EXTINF:-1 group-title="咪咕视频",中国天气
-http://175.24.134.198:1234/959986621
+http://218.81.0.25:3000/959986621
 #EXTINF:-1 group-title="咪咕视频",山东教育
-http://175.24.134.198:1234/609154353
+http://218.81.0.25:3000/609154353
 #EXTINF:-1 group-title="咪咕视频",熊猫频道01高清
-http://175.24.134.198:1234/609158151
+http://218.81.0.25:3000/609158151
 #EXTINF:-1 group-title="咪咕视频",熊猫频道1
-http://175.24.134.198:1234/608933610
+http://218.81.0.25:3000/608933610
 #EXTINF:-1 group-title="咪咕视频",熊猫频道2
-http://175.24.134.198:1234/608933640
+http://218.81.0.25:3000/608933640
 #EXTINF:-1 group-title="咪咕视频",熊猫频道3
-http://175.24.134.198:1234/608934619
+http://218.81.0.25:3000/608934619
 #EXTINF:-1 group-title="咪咕视频",熊猫频道4
-http://175.24.134.198:1234/608934721
+http://218.81.0.25:3000/608934721
 #EXTINF:-1 group-title="咪咕视频",熊猫频道5
-http://175.24.134.198:1234/608935104
+http://218.81.0.25:3000/608935104
 #EXTINF:-1 group-title="咪咕视频",熊猫频道6
-http://175.24.134.198:1234/608935797
+http://218.81.0.25:3000/608935797
 #EXTINF:-1 group-title="咪咕视频",熊猫频道7
-http://175.24.134.198:1234/609169286
+http://218.81.0.25:3000/609169286
 #EXTINF:-1 group-title="咪咕视频",熊猫频道8
-http://175.24.134.198:1234/609169287
+http://218.81.0.25:3000/609169287
 #EXTINF:-1 group-title="咪咕视频",熊猫频道9
-http://175.24.134.198:1234/609169226
+http://218.81.0.25:3000/609169226
 #EXTINF:-1 group-title="咪咕视频",熊猫频道10
-http://175.24.134.198:1234/609169285
+http://218.81.0.25:3000/609169285
 #EXTINF:-1 group-title="咪咕视频",最强综艺趴
-http://175.24.134.198:1234/629942228
+http://218.81.0.25:3000/629942228
 #EXTINF:-1 group-title="咪咕视频",嘉佳卡通
-http://175.24.134.198:1234/614952364
+http://218.81.0.25:3000/614952364
 #EXTINF:-1 group-title="咪咕视频",经典动画大集合
-http://175.24.134.198:1234/629942219
+http://218.81.0.25:3000/629942219
 #EXTINF:-1 group-title="咪咕视频",新动漫
-http://175.24.134.198:1234/961930269
+http://218.81.0.25:3000/961930269
 #EXTINF:-1 group-title="咪咕视频",新动力量创一流
-http://175.24.134.198:1234/713589837
+http://218.81.0.25:3000/713589837
 #EXTINF:-1 group-title="咪咕视频",中华特产
-http://175.24.134.198:1234/959986618
+http://218.81.0.25:3000/959986618
 #EXTINF:-1 group-title="咪咕视频",环球旅游
-http://175.24.134.198:1234/958475356
+http://218.81.0.25:3000/958475356
 #EXTINF:-1 group-title="咪咕视频",梨园频道
-http://175.24.134.198:1234/961930369
+http://218.81.0.25:3000/961930369
 #EXTINF:-1 group-title="HS电影直播频道",刘德华电影
 https://live.metshop.top/huya/11342424
 #EXTINF:-1 group-title="HS电影直播频道",功夫电影
