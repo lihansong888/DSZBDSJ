@@ -64,13 +64,13 @@ http://221.7.49.226:50085/tsfile/live/0017_8.m3u8?key=txiptv&playlive=1&authid=0
 #EXTINF:-1 group-title="HS央卫IPTV",湖南卫视
 http://59.172.112.202:8000/hls/18/index.m3u8
 #EXTINF:-1 group-title="HS央卫IPTV",江苏卫视
-http://59.172.112.202:8000/hls/20/index.m3u8
+http://hbhyjq.ufyct.com:1088/hls/35/index.m3u8
 #EXTINF:-1 group-title="HS央卫IPTV",浙江卫视
 http://ali-xwl.cztv.com/live/channel011080Plxw.m3u8
 #EXTINF:-1 group-title="HS央卫IPTV",东方卫视
 http://59.172.112.202:8000/hls/21/index.m3u8
 #EXTINF:-1 group-title="HS央卫IPTV",深圳卫视
-http://221.226.51.220:50081/newlive/live/hls/32/live.m3u8
+http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_SHENZHEN-HQ/G_SHENZHEN-HQ.m3u8
 #EXTINF:-1 group-title="HS央卫IPTV",北京卫视
 http://hbhyjq.ufyct.com:1088/hls/37/index.m3u8
 #EXTINF:-1 group-title="HS央卫IPTV",湖北卫视
@@ -84,7 +84,7 @@ http://hbhyjq.ufyct.com:1088/hls/43/index.m3u8
 #EXTINF:-1 group-title="HS央卫IPTV",海南卫视
 http://123.207.224.130:123/hainan/hainan.php?id=hnws
 #EXTINF:-1 group-title="HS央卫IPTV",重庆卫视
-http://221.226.51.220:50081/newlive/live/hls/28/live.m3u8
+http://59.172.112.202:8000/hls/37/index.m3u8
 #EXTINF:-1 group-title="HS央卫IPTV",四川卫视
 http://hbhyjq.ufyct.com:1088/hls/44/index.m3u8
 #EXTINF:-1 group-title="HS央卫IPTV",河南卫视
@@ -94,13 +94,13 @@ http://218.81.0.25:3000/783847495
 #EXTINF:-1 group-title="HS央卫IPTV",辽宁卫视
 http://218.81.0.25:3000/630291707
 #EXTINF:-1 group-title="HS央卫IPTV",安徽卫视
-http://221.226.51.220:50081/newlive/live/hls/36/live.m3u8
+http://59.172.112.202:8000/hls/28/index.m3u8
 #EXTINF:-1 group-title="HS央卫IPTV",河北卫视
 http://218.81.0.25:3000/962042070
 #EXTINF:-1 group-title="HS央卫IPTV",山东卫视
-http://221.226.51.220:50081/newlive/live/hls/34/live.m3u8
+http://hbhyjq.ufyct.com:1088/hls/40/index.m3u8
 #EXTINF:-1 group-title="HS央卫IPTV",天津卫视
-http://221.226.51.220:50081/newlive/live/hls/26/live.m3u8
+http://59.172.112.202:8000/hls/26/index.m3u8
 #EXTINF:-1 group-title="HS央卫IPTV",吉林卫视
 http://218.81.0.25:3000/947472500
 #EXTINF:-1 group-title="HS央卫IPTV",陕西卫视
@@ -110,7 +110,7 @@ http://218.81.0.25:3000/738910535
 #EXTINF:-1 group-title="HS央卫IPTV",内蒙古卫视
 http://121.57.88.206:898/hls/19/index.m3u8
 #EXTINF:-1 group-title="HS央卫IPTV",云南卫视
-http://221.226.51.220:50081/newlive/live/hls/33/live.m3u8
+http://36.249.161.86:1905/relay/ysp-ynws.m3u8
 #EXTINF:-1 group-title="HS央卫IPTV",贵州卫视
 http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_GUIZHOU-HQ/G_GUIZHOU-HQ.m3u8
 #EXTINF:-1 group-title="HS央卫IPTV",山西卫视
@@ -120,7 +120,7 @@ http://218.81.0.25:3000/947472506
 #EXTINF:-1 group-title="HS央卫IPTV",甘肃卫视
 http://119.62.24.75:50085/tsfile/live/0131_1.m3u8?key=txiptv&playlive=0&authid=0
 #EXTINF:-1 group-title="HS央卫IPTV",西藏卫视
-http://58.56.162.102:4466/newlive/live/hls/45/live.m3u8
+http://36.249.161.86:1905/relay/ysp-xzws.m3u8
 #EXTINF:-1 group-title="HS央卫IPTV",新疆卫视
 http://119.62.24.75:50085/tsfile/live/1001_1.m3u8?key=txiptv&playlive=0&authid=0
 #EXTINF:-1 group-title="HS央卫IPTV",兵团卫视
@@ -353,6 +353,8 @@ http://gslbserv.itv.cmvideo.cn:80/6918130250570453526/1.m3u8?channel-id=ystenliv
 http://gslbserv.itv.cmvideo.cn:80/6113730085955692619/1.m3u8?channel-id=wasusyt&Contentid=6113730085955692619&livemode=1&stbId=toShengfen&mode=1
 #EXTINF:-1 group-title="HS央卫IPTV",CCTV15
 http://gslbserv.itv.cmvideo.cn:80/4832596595465032187/1.m3u8?channel-id=ystenlive&Contentid=4832596595465032187&livemode=1&stbId=toShengfen&mode=1
+#EXTINF:-1 group-title="HS央卫IPTV",深圳卫视
+http://221.226.51.220:50081/newlive/live/hls/32/live.m3u8
 #EXTINF:-1 group-title="HS央卫IPTV",天津卫视
 http://221.226.51.220:50081/newlive/live/hls/26/live.m3u8$1080p
 #EXTINF:-1 group-title="HS央卫IPTV",贵州卫视
@@ -1363,6 +1365,8 @@ https://live.metshop.top/huya/11342424
 https://live.metshop.top/huya/11352941
 #EXTINF:-1 group-title="HS电影直播频道",古天乐电影
 https://live.metshop.top/huya/29982675
+#EXTINF:-1 group-title="HS电影直播频道",周星驰电影
+https://live.metshop.top/huya/11342412
 #EXTINF:-1 group-title="HS电影直播频道",宇宙科幻合集
 https://live.metshop.top/huya/11342428
 #EXTINF:-1 group-title="HS电影直播频道",强森电影
@@ -1417,6 +1421,8 @@ http://live.metshop.top/huya/11352974?cdn=alicdn
 http://live.metshop.top/huya/21059585?cdn=alicdn
 #EXTINF:-1 group-title="HS电影直播频道",电影谍战片
 http://live.metshop.top/huya/21059587?cdn=alicdn
+#EXTINF:-1 group-title="HS电影直播频道",电影贺岁
+http://live.metshop.top/huya/11601971?cdn=alicdn
 #EXTINF:-1 group-title="HS电影直播频道",电影高分动作
 http://live.metshop.top/huya/11352884?cdn=alicdn
 #EXTINF:-1 group-title="HS电影直播频道",罪犯电影
