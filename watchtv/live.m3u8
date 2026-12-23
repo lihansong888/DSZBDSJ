@@ -38,7 +38,7 @@ http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_CCTV-15-HQ/G_CCTV-15-HQ.m3u8
 #EXTINF:-1 group-title="HS央卫IPTV",CCTV16
 http://112.27.5.218:9901/tsfile/live/faacts/1001_1.m3u8?key=txiptv&playlive=1&authid=0
 #EXTINF:-1 group-title="HS央卫IPTV",CCTV16(4K)
-http://62.210.89.250:24696/?id=8ca2bef5f655512b
+https://my5353.com/cctv164k
 #EXTINF:-1 group-title="HS央卫IPTV",CCTV17
 http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_CCTV-17-HQ/G_CCTV-17-HQ.m3u8
 #EXTINF:-1 group-title="HS央卫IPTV",CGTN
@@ -400,18 +400,6 @@ http://221.226.51.220:50081/newlive/live/hls/37/live.m3u8$1080p
 #EXTINF:-1 group-title="HS央卫IPTV",三沙卫视
 http://221.226.51.220:50081/newlive/live/hls/38/live.m3u8$1080p
 #EXTINF:-1 group-title="地方频道",💚黑龙江卫视
-http://112.99.195.122:65000/tsfile/live/0143_1.m3u8?key=txiptv&playlive=1&authid=0
-#EXTINF:-1 group-title="地方频道",黑龙江影视
-http://112.99.195.122:65000/tsfile/live/1025_1.m3u8?key=txiptv&playlive=1&authid=0
-#EXTINF:-1 group-title="地方频道",黑龙江文体
-http://112.99.195.122:65000/tsfile/live/1026_1.m3u8?key=txiptv&playlive=1&authid=0
-#EXTINF:-1 group-title="地方频道",黑龙江都市
-http://112.99.195.122:65000/tsfile/live/1027_1.m3u8?key=txiptv&playlive=1&authid=0
-#EXTINF:-1 group-title="地方频道",黑龙江新闻法治
-http://112.99.195.122:65000/tsfile/live/1028_1.m3u8?key=txiptv&playlive=1&authid=0
-#EXTINF:-1 group-title="地方频道",黑龙江少儿
-http://112.99.195.122:65000/tsfile/live/1030_1.m3u8?key=txiptv&playlive=1&authid=0
-#EXTINF:-1 group-title="地方频道",💚黑龙江卫视
 https://idclive.hljtv.com:4430/live/hljws_own.m3u8$官网内置解码线路
 #EXTINF:-1 group-title="地方频道",黑龙江新闻
 https://idclive.hljtv.com:4430/live/hljxw_hd.m3u8$官网内置解码线路
@@ -423,12 +411,6 @@ https://idclive.hljtv.com:4430/live/hljwy_hd.m3u8$官网内置解码线路
 https://idclive.hljtv.com:4430/live/dushi_hd.m3u8$官网内置解码线路
 #EXTINF:-1 group-title="地方频道",黑龙江农业
 https://idclive.hljtv.com:4430/live/hljgg_hd.m3u8$官网内置解码线路
-#EXTINF:-1 group-title="地方频道",哈尔滨新闻
-http://stream.hrbtv.net/xwzh/sd/live.m3u8$官网
-#EXTINF:-1 group-title="地方频道",哈尔滨影视
-http://stream.hrbtv.net/yspd/sd/live.m3u8$官网
-#EXTINF:-1 group-title="地方频道",哈尔滨生活
-http://stream.hrbtv.net/shpd/sd/live.m3u8$官网
 #EXTINF:-1 group-title="地方频道",💚吉林卫视
 https://live-master.jlntv.cn/jlwshd/sd/live.m3u8
 #EXTINF:-1 group-title="地方频道",吉祥新闻
@@ -439,8 +421,6 @@ http://123.207.224.130:123/jilin/jilin.php?id=jlszh
 http://123.207.224.130:123/jilin/jilin.php?id=ybws
 #EXTINF:-1 group-title="地方频道",长春综合
 http://123.207.224.130:123/jilin/jilin.php?id=cczh
-#EXTINF:-1 group-title="地方频道",💚辽宁卫视
-http://110.72.39.159:808/hls/33/index.m3u8
 #EXTINF:-1 group-title="地方频道",辽宁体育
 http://120.76.248.139/live/bfgd/4200000611.m3u8
 #EXTINF:-1 group-title="地方频道",辽宁教育青少
@@ -448,25 +428,25 @@ http://120.76.248.139/live/bfgd/4200000075.m3u8
 #EXTINF:-1 group-title="地方频道",辽宁经济
 http://120.76.248.139/live/bfgd/4200000076.m3u8
 #EXTINF:-1 group-title="地方频道",💚河南卫视
-http://124.77.81.21:1905/hntv-145
+http://27.184.211.234:8088/hntv-145
 #EXTINF:-1 group-title="地方频道",河南民生
-http://124.77.81.21:1905/hntv-146
+http://103.38.82.178:5006/hntv-146
 #EXTINF:-1 group-title="地方频道",河南法治
-http://124.77.81.21:1905/hntv-147
+http://103.38.82.178:5006/hntv-147
 #EXTINF:-1 group-title="地方频道",河南电视剧
-http://124.77.81.21:1905/hntv-148
+http://103.38.82.178:5006/hntv-148
 #EXTINF:-1 group-title="地方频道",河南新闻
-http://124.77.81.21:1905/hntv-149
+http://103.38.82.178:5006/hntv-149
 #EXTINF:-1 group-title="地方频道",河南公共
-http://124.77.81.21:1905/hntv-151
+http://103.38.82.178:5006/hntv-151
 #EXTINF:-1 group-title="地方频道",河南梨园
-http://124.77.81.21:1905/hntv-154
+http://103.38.82.178:5006/hntv-154
 #EXTINF:-1 group-title="地方频道",武术世界
-http://124.77.81.21:1905/hntv-156
+http://103.38.82.178:5006/hntv-156
 #EXTINF:-1 group-title="地方频道",文物宝库
-http://124.77.81.21:1905/hntv-155
+http://103.38.82.178:5006/hntv-155
 #EXTINF:-1 group-title="地方频道",国学频道
-http://124.77.81.21:1905/hntv-194
+http://103.38.82.178:5006/hntv-194
 #EXTINF:-1 group-title="地方频道",💚河北卫视
 http://tv.pull.hebtv.com/jishi/weishipindao.m3u8?t=1893427200&k=590149d139a9820d4a4e5c89383199b1
 #EXTINF:-1 group-title="地方频道",河北经济生活
@@ -499,8 +479,6 @@ http://223.78.65.165:9901/tsfile/live/1005_1.m3u8?key=txiptv&playlive=1&authid=0
 http://223.78.65.165:9901/tsfile/live/1007_1.m3u8?key=txiptv&playlive=1&authid=0
 #EXTINF:-1 group-title="地方频道",山东少儿
 http://223.78.65.165:9901/tsfile/live/1008_1.m3u8?key=txiptv&playlive=1&authid=0
-#EXTINF:-1 group-title="地方频道",山东教育卫视
-http://test1.live.sdetv.com.cn/live/dianshizhibo/playlist.m3u8
 #EXTINF:-1 group-title="地方频道",💚山西黄河
 http://113.26.251.182:8009/hls/24/index.m3u8
 #EXTINF:-1 group-title="地方频道",山西经济与科技
@@ -539,58 +517,54 @@ http://xatv-yt.xiancity.cn/live/7/index.m3u8
 http://219.145.93.74:10000/tsfile/live/1000_1.m3u8?key=txiptv&playlive=1&authid=0$陕西电信酒店
 #EXTINF:-1 group-title="地方频道",都市青春
 http://219.145.93.74:10000/tsfile/live/1001_1.m3u8?key=txiptv&playlive=1&authid=0$陕西电信酒店
-#EXTINF:-1 group-title="地方频道",💚甘肃卫视
-http://110.72.39.159:808/hls/36/index.m3u8
 #EXTINF:-1 group-title="地方频道",兰州新闻
 http://221.7.49.226:50085/tsfile/live/0018_1.m3u8?key=txiptv&playlive=1&authid=0
 #EXTINF:-1 group-title="地方频道",💚青海卫视
 http://112.27.5.218:9901/tsfile/live/faacts/0140_1.m3u8?key=txiptv&playlive=1&authid=0
-#EXTINF:-1 group-title="地方频道",西宁新闻
-https://liveout.xntv.tv/a65jur/96iln2.m3u8
 #EXTINF:-1 group-title="地方频道",💚湖北卫视
-http://123.14.89.92:3333/proxy/hbtv-431.m3u8
+http://103.38.82.178:5006/proxy/hbtv-431.m3u8
 #EXTINF:-1 group-title="地方频道",湖北经视
-http://123.14.89.92:3333/proxy/hbtv-432.m3u8
+http://103.38.82.178:50063/proxy/hbtv-432.m3u8
 #EXTINF:-1 group-title="地方频道",湖北综合
-http://123.14.89.92:3333/proxy/hbtv-433.m3u8
+http://103.38.82.178:5006/proxy/hbtv-433.m3u8
 #EXTINF:-1 group-title="地方频道",湖北影视
-http://123.14.89.92:3333/proxy/hbtv-435.m3u8
+http://103.38.82.178:5006/proxy/hbtv-435.m3u8
 #EXTINF:-1 group-title="地方频道",湖北垄上
-http://123.14.89.92:3333/proxy/hbtv-438.m3u8
+http://103.38.82.178:5006/proxy/hbtv-438.m3u8
 #EXTINF:-1 group-title="地方频道",襄阳综合
-http://123.14.89.92:3333/relay/gdy-3061-1500.m3u8
+http://103.38.82.178:5006/relay/gdy-3061-1500.m3u8
 #EXTINF:-1 group-title="地方频道",襄阳经济生活
-http://123.14.89.92:3333/relay/gdy-2675-1500.m3u8
+http://103.38.82.178:5006/relay/gdy-2675-1500.m3u8
 #EXTINF:-1 group-title="地方频道",随州综合
-http://123.14.89.92:3333/relay/gdy-304-1487.m3u8
+http://103.38.82.178:5006/relay/gdy-304-1487.m3u8
 #EXTINF:-1 group-title="地方频道",随州农村
-http://123.14.89.92:3333/relay/gdy-305-1487.m3u8
+http://103.38.82.178:5006/relay/gdy-305-1487.m3u8
 #EXTINF:-1 group-title="地方频道",蔡甸新闻综合
-http://123.14.89.92:3333/relay/gdy-1982-3165.m3u8
+http://103.38.82.178:5006/relay/gdy-1982-3165.m3u8
 #EXTINF:-1 group-title="地方频道",新洲综合
-http://123.14.89.92:3333/relay/gdy-2904-3951.m3u8
+http://103.38.82.178:5006/relay/gdy-2904-3951.m3u8
 #EXTINF:-1 group-title="地方频道",黄石新闻综合
-http://123.14.89.92:3333/relay/gdy-3031-3065.m3u8
+http://103.38.82.178:5006/relay/gdy-3031-3065.m3u8
 #EXTINF:-1 group-title="地方频道",恩施文旅
-http://123.14.89.92:3333/relay/gdy-1811-3179.m3u8
+http://103.38.82.178:5006/relay/gdy-1811-3179.m3u8
 #EXTINF:-1 group-title="地方频道",巴东综合
-http://123.14.89.92:3333/relay/gdy-3522-3179.m3u8
+http://103.38.82.178:5006/relay/gdy-3522-3179.m3u8
 #EXTINF:-1 group-title="地方频道",咸丰综合
-http://123.14.89.92:3333/relay/gdy-3567-3179.m3u8
+http://103.38.82.178:5006/relay/gdy-3567-3179.m3u8
 #EXTINF:-1 group-title="地方频道",孝感新闻
-http://123.14.89.92:3333/relay/gdy-64-1114.m3u8
+http://103.38.82.178:5006/relay/gdy-64-1114.m3u8
 #EXTINF:-1 group-title="地方频道",孝感生活
-http://123.14.89.92:3333/relay/gdy-3683-1114.m3u8
+http://103.38.82.178:5006/relay/gdy-3683-1114.m3u8
 #EXTINF:-1 group-title="地方频道",监利综合
-http://123.14.89.92:3333/relay/gdy-2199-2013.m3u8
+http://103.38.82.178:5006/relay/gdy-2199-2013.m3u8
 #EXTINF:-1 group-title="地方频道",恩施综合
-http://123.14.89.92:3333/relay/gdy-3724-3179.m3u8
+http://103.38.82.178:5006/relay/gdy-3724-3179.m3u8
 #EXTINF:-1 group-title="地方频道",阳新综合
-http://123.14.89.92:3333/relay/gdy-3831-1887.m3u8
+http://103.38.82.178:5006/relay/gdy-3831-1887.m3u8
 #EXTINF:-1 group-title="地方频道",房县综合
-http://123.14.89.92:3333/relay/gdy-3947-4736.m3u8
+http://103.38.82.178:5006/relay/gdy-3947-4736.m3u8
 #EXTINF:-1 group-title="地方频道",郧阳电视台
-http://123.14.89.92:3333/relay/gdy-3820-3659.m3u8
+http://103.38.82.178:5006/relay/gdy-3820-3659.m3u8
 #EXTINF:-1 group-title="地方频道",💚湖北卫视
 http://183.94.146.79:9901/tsfile/live/0124_1.m3u8?key=txiptv&playlive=1&authid=0
 #EXTINF:-1 group-title="地方频道",湖北经视
@@ -631,10 +605,6 @@ https://liveplay.ycrmt.cn/sxgd/zhpd.m3u8
 https://liveplay.ycrmt.cn/sxgd/lysh.m3u8
 #EXTINF:-1 group-title="地方频道",长阳综合
 https://changyang-live21.cjyun.org/10114/s10114-cy1t.m3u8?auth_key=1798732799-ced13be0a8ae11efa7dfa7dfd677b8f3-0-69b7adceccbc5ea8f2cc6f34b34171af
-#EXTINF:-1 group-title="地方频道",十堰新闻
-https://p8.vzan.com/slowlive/687885422202942639/live.m3u8
-#EXTINF:-1 group-title="地方频道",十堰经济
-https://p8.vzan.com/slowlive/701367497774448672/live.m3u8
 #EXTINF:-1 group-title="地方频道",荆门新闻
 http://stream.jmtv.com.cn/xwzh/sd/live.m3u8$官网源
 #EXTINF:-1 group-title="地方频道",恩施文旅
