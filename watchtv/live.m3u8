@@ -636,23 +636,23 @@ http://218.77.84.102:85/tsfile/live/156/2011_1.m3u8?key=txiptv$湖南/永州/电
 #EXTINF:-1 group-title="地方频道",郴州综合
 http://demo1.ruisilink.top:9000/rtp/239.76.253.75:9000$电信
 #EXTINF:-1 group-title="地方频道",💚江苏卫视
-http://59.172.112.202:8000/hls/20/index.m3u8
+http://175.30.70.67:8088/proxy/jstv-670.m3u8#http://59.172.112.202:8000/hls/20/index.m3u8
 #EXTINF:-1 group-title="地方频道",江苏新闻
-http://106.52.119.159:1234/626064693
+http://175.30.70.67:8088/proxy/jstv-668.m3u8
 #EXTINF:-1 group-title="地方频道",江苏体育
-http://106.52.119.159:1234/626064707
+http://175.30.70.67:8088/proxy/jstv-665.m3u8
 #EXTINF:-1 group-title="地方频道",江苏城市
-http://106.52.119.159:1234/626064714
+http://175.30.70.67:8088/proxy/jstv-669.m3u8
 #EXTINF:-1 group-title="地方频道",江苏国际
-http://106.52.119.159:1234/626064674
+http://175.30.70.67:8088/proxy/jstv-671.m3u8
 #EXTINF:-1 group-title="地方频道",江苏教育
-http://106.52.119.159:1234/628008321
+http://175.30.70.67:8088/proxy/jstv-666.m3u8
 #EXTINF:-1 group-title="地方频道",江苏影视
-http://106.52.119.159:1234/626064697
+http://175.30.70.67:8088/proxy/jstv-664.m3u8
 #EXTINF:-1 group-title="地方频道",江苏综艺
-http://106.52.119.159:1234/626065193
+http://175.30.70.67:8088/proxy/jstv-663.m3u8
 #EXTINF:-1 group-title="地方频道",优漫卡通
-http://106.52.119.159:1234/626064703
+http://175.30.70.67:8088/proxy/jstv-667.m3u8
 #EXTINF:-1 group-title="地方频道",苏州4k
 https://live-auth.51kandianshi.com/szgd/csztv4k_hd.m3u8
 #EXTINF:-1 group-title="地方频道",苏州新闻综合
@@ -800,15 +800,15 @@ http://221.7.49.226:50085/tsfile/live/0123_1.m3u8?key=txiptv&playlive=1&authid=0
 #EXTINF:-1 group-title="地方频道",💚四川卫视
 http://183.223.157.33:9901/tsfile/live/0123_1.m3u8?key=txiptv&playlive=1&authid=0
 #EXTINF:-1 group-title="地方频道",四川经济
-http://183.223.157.33:9901/tsfile/live/1000_1.m3u8?key=txiptv&playlive=1&authid=0
+
 #EXTINF:-1 group-title="地方频道",四川文旅
-http://183.223.157.33:9901/tsfile/live/1001_1.m3u8?key=txiptv&playlive=1&authid=0
+
 #EXTINF:-1 group-title="地方频道",四川新闻
-http://183.223.157.33:9901/tsfile/live/1003_1.m3u8?key=txiptv&playlive=1&authid=0
+
 #EXTINF:-1 group-title="地方频道",四川科教
-http://183.223.157.33:9901/tsfile/live/1005_1.m3u8?key=txiptv&playlive=1&authid=0
+
 #EXTINF:-1 group-title="地方频道",峨眉电影
-http://183.223.157.33:9901/tsfile/live/1006_1.m3u8?key=txiptv&playlive=1&authid=0
+
 #EXTINF:-1 group-title="地方频道",💚广东卫视
 http://59.172.112.202:8000/hls/23/index.m3u8
 #EXTINF:-1 group-title="地方频道",广东珠江
@@ -1014,20 +1014,38 @@ http://test5.btzx.com.cn/live/13TV.stream/playlist.m3u8
 #EXTINF:-1 group-title="地方频道",玛纳斯综合
 http://218.84.127.245:1026/hls/main1/playlist.m3u8?zxinjd
 #EXTINF:-1 group-title="地方频道",💚北京卫视
+http://175.30.70.67:8088/proxy/beijing-tv-sn.m3u8
+#EXTINF:-1 group-title="地方频道",BRTV文艺
+http://175.30.70.67:8088/proxy/beijing-tv-wy.m3u8
+#EXTINF:-1 group-title="地方频道",BRTV科教
+http://175.30.70.67:8088/proxy/beijing-tv-kj.m3u8
+#EXTINF:-1 group-title="地方频道",BRTV影视
+http://175.30.70.67:8088/proxy/beijing-tv-ys.m3u8
+#EXTINF:-1 group-title="地方频道",BRTV财经
+http://175.30.70.67:8088/proxy/beijing-tv-cj.m3u8
+#EXTINF:-1 group-title="地方频道",BRTV体育
+http://175.30.70.67:8088/proxy/beijing-tv-ty.m3u8
+#EXTINF:-1 group-title="地方频道",BRTV生活
+http://175.30.70.67:8088/proxy/beijing-tv-sh.m3u8
+#EXTINF:-1 group-title="地方频道",BRTV新闻
+http://175.30.70.67:8088/proxy/beijing-tv-xw.m3u8
+#EXTINF:-1 group-title="地方频道",卡酷少儿
+http://175.30.70.67:8088/proxy/beijing-tv-se.m3u8
+#EXTINF:-1 group-title="地方频道",💚北京卫视
 http://114.241.110.52:85/tsfile/live/16/1016_1.m3u8?key=txiptv
-#EXTINF:-1 group-title="地方频道",BTV新闻
+#EXTINF:-1 group-title="地方频道",BRTV新闻
 http://114.241.110.52:85/tsfile/live/24/1024_1.m3u8?key=txiptv
-#EXTINF:-1 group-title="地方频道",BTV体育
+#EXTINF:-1 group-title="地方频道",BRTV体育
 http://114.241.110.52:85/tsfile/live/25/1025_1.m3u8?key=txiptv
-#EXTINF:-1 group-title="地方频道",BTV文艺
+#EXTINF:-1 group-title="地方频道",BRTV文艺
 http://114.241.110.52:85/tsfile/live/17/1017_1.m3u8?key=txiptv
-#EXTINF:-1 group-title="地方频道",BTV科教
+#EXTINF:-1 group-title="地方频道",BRTV科教
 http://114.241.110.52:85/tsfile/live/18/1018_1.m3u8?key=txiptv
-#EXTINF:-1 group-title="地方频道",BTV影视
+#EXTINF:-1 group-title="地方频道",BRTV影视
 http://114.241.110.52:85/tsfile/live/19/1019_1.m3u8?key=txiptv
-#EXTINF:-1 group-title="地方频道",BTV财经
+#EXTINF:-1 group-title="地方频道",BRTV财经
 http://114.241.110.52:85/tsfile/live/20/1020_1.m3u8?key=txiptv
-#EXTINF:-1 group-title="地方频道",BTV生活
+#EXTINF:-1 group-title="地方频道",BRTV生活
 http://114.241.110.52:85/tsfile/live/22/1022_1.m3u8?key=txiptv
 #EXTINF:-1 group-title="地方频道",💚天津卫视
 http://60.26.14.209:85/tsfile/live/5/1000.m3u8?key=txiptv
@@ -1359,8 +1377,6 @@ https://live.metshop.top/huya/11342424
 https://live.metshop.top/huya/11352941
 #EXTINF:-1 group-title="HS电影直播频道",古天乐电影
 https://live.metshop.top/huya/29982675
-#EXTINF:-1 group-title="HS电影直播频道",周星驰电影
-https://live.metshop.top/huya/11342412
 #EXTINF:-1 group-title="HS电影直播频道",宇宙科幻合集
 https://live.metshop.top/huya/11342428
 #EXTINF:-1 group-title="HS电影直播频道",强森电影
@@ -1415,8 +1431,6 @@ http://live.metshop.top/huya/11352974?cdn=alicdn
 http://live.metshop.top/huya/21059585?cdn=alicdn
 #EXTINF:-1 group-title="HS电影直播频道",电影谍战片
 http://live.metshop.top/huya/21059587?cdn=alicdn
-#EXTINF:-1 group-title="HS电影直播频道",电影贺岁
-http://live.metshop.top/huya/11601971?cdn=alicdn
 #EXTINF:-1 group-title="HS电影直播频道",电影高分动作
 http://live.metshop.top/huya/11352884?cdn=alicdn
 #EXTINF:-1 group-title="HS电影直播频道",罪犯电影
