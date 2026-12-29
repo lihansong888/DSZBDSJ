@@ -1371,6 +1371,8 @@ http://218.81.0.25:3000/959986618
 http://218.81.0.25:3000/958475356
 #EXTINF:-1 group-title="咪咕视频",梨园频道
 http://218.81.0.25:3000/961930369
+#EXTINF:-1 group-title="HS电影直播频道",刘德华电影
+https://live.metshop.top/huya/11342424
 #EXTINF:-1 group-title="HS电影直播频道",功夫电影
 https://live.metshop.top/huya/11352941
 #EXTINF:-1 group-title="HS电影直播频道",古天乐电影
@@ -1389,6 +1391,8 @@ https://live.metshop.top/huya/11342386
 https://live.metshop.top/huya/21059574
 #EXTINF:-1 group-title="HS电影直播频道",李连杰电影
 https://live.metshop.top/huya/11342390
+#EXTINF:-1 group-title="HS电影直播频道",林正英电影
+https://live.metshop.top/huya/11342421
 #EXTINF:-1 group-title="HS电影直播频道",枪战电影
 https://live.metshop.top/huya/21059579
 #EXTINF:-1 group-title="HS电影直播频道",武侠电影
@@ -1425,6 +1429,8 @@ http://live.metshop.top/huya/11342423?cdn=alicdn
 http://live.metshop.top/huya/11342429?cdn=alicdn
 #EXTINF:-1 group-title="HS电影直播频道",电影犯罪片
 http://live.metshop.top/huya/11352974?cdn=alicdn
+#EXTINF:-1 group-title="HS电影直播频道",电影谍战
+http://live.metshop.top/huya/21059585?cdn=alicdn
 #EXTINF:-1 group-title="HS电影直播频道",电影谍战片
 http://live.metshop.top/huya/21059587?cdn=alicdn
 #EXTINF:-1 group-title="HS电影直播频道",电影贺岁
